@@ -3,6 +3,7 @@ body{
     background-color: #e8edff;
     margin: 0;
     padding: 0;
+    padding-bottom: 70px;
 }
 .header{
     background-color: #8894ff;
@@ -15,7 +16,6 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
     gap: 0.5rem;
 }
 .Name{
