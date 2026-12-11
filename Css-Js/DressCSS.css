@@ -1,0 +1,116 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #e8edff;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: #8894ff;
+    color: white;
+    height: 10px;
+    padding: 2%;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); */
+}
+.header .Name{
+    font-size: 2em;
+    font-weight: bold;
+    float: left;
+    margin-top: -1%;
+
+}
+.Cameraframe{
+    width: 50%;
+    height: 475px;
+    display: block;
+    margin: auto;
+    margin-top: 15px;
+    background-color: rgb(255, 255, 255);
+    padding: 25px 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    float: center;
+}
+.Test{
+    width: 50%;
+    height: 275px;
+    background-color: rgb(191, 191, 191);
+    float: center;
+    margin: auto;
+    margin-bottom: 50px; 
+    border: none;
+    border-radius: 25px;
+    display: block;
+}
+.WebCam{
+    width: 100%;
+    border-radius: 25px;
+}
+.CameraBtn{
+    background-color: #000000;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    display: block;
+    margin: auto;
+    float: bottom;
+    cursor: pointer;
+}
+.header .AboutUs{
+    background-color: #ff0000;
+    padding: 10px 10px;
+    float: right;
+    margin-top: -25px;
+}
+.header .AboutUs .Linked a{
+    font-weight: bold;
+    font-size: 2em;
+    color: white;
+    text-decoration: none;
+}
+.container{
+    padding: 5px;
+    margin-left: 5px;
+    text-align: left;
+}
+.container button{
+    background-color: #4CAF50;
+    color: white;
+}
+.bottom{
+    position: fixed;
+    display: flex;
+
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #8894ff;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.footerbtn{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+}
+.footerbtn + footerbtn{
+   border-left: 2px solid white;
+}
+
+.divider{
+    width: 5px;
+    height: 75%;
+    background-color: white;
+    align-self: center;
+    border-radius: 1px;
+}
