@@ -52,15 +52,12 @@ body{
     margin: 15px auto 0;
     cursor: pointer;
 }
-.AboutUs{
-    background-color: #ff0000;
-    padding: 10px;
-}
 .About{
     font-weight: bold;
     font-size: 2em;
     color: white;
     text-decoration: none;
+    padding: 10px;
 }
 .container{
     padding: 5px;
